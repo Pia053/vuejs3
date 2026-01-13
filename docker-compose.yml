@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  vue-dev:
+    # Build từ Dockerfile ở thư mục hiện tại
+    build: .
+    # Đặt tên container cho dễ tìm
+    container_name: vue_container_dev
+    # Map cổng: Cổng 5173 máy em <-> Cổng 5173 container
+    ports:
+      - "5173:5173"
+    # Quan trọng: Đồng bộ file (Volume Mapping)
+    volumes:
+      # Map folder code hiện tại (.) vào folder /app trong container
+      # Giúp em sửa code ở ngoài, trong container tự cập nhật (Hot Reload)
+      - .:/app
+      # Giữ lại folder node_modules của container, không cho máy thật ghi đè lên
+      - /app/node_modules
