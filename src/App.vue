@@ -2,7 +2,7 @@
   <div class="app-container">
     <h1>Project Vue Foundation</h1>
 
-    <WelcomeItem />
+    <!-- <WelcomeItem />
     <br />
     <LearnRef />
     <br />
@@ -25,7 +25,11 @@
     <DeepWatch />
 
     <br />
-    <WatchMaster />
+    <WatchMaster /> -->
+
+    <!-- <Parent /> -->
+
+    <CustomeVModelParent />
   </div>
 </template>
 
@@ -37,7 +41,9 @@ import LearnComputed from "./components/LearnComputed.vue";
 import LearnReactive from "./components/LearnReactive.vue";
 import LearnRef from "./components/LearnRef.vue";
 import LearnWatch from "./components/LearnWatch.vue";
+import Parent from "./components/Parent.vue";
 import Todo from "./components/Todo.vue";
+import CustomeVModelParent from "./components/v-model/CustomeVModelParent.vue";
 import WatchMaster from "./components/WatchMaster.vue";
 import WelcomeItem from "./components/WelcomeItem.vue";
 </script>
